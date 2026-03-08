@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite 3D Item Shop</title>
+    <meta name="description"
+        content="View the current Fortnite item shop with beautiful 3D cards, prices, and return dates.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="app-container">
+        <header>
+            <h1><span class="highlight">Fortnite</span> Shop Showcase</h1>
+            <p>Live Item Shop • 3D Previews • Rarity Data</p>
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for items, bundles, styles...">
+        </div>
+
+        <div id="loading" class="loading-state">
+            <div class="spinner"></div>
+            <p>Fetching latest shop data...</p>
+        </div>
+
+        <main id="shop-grid" class="shop-grid hidden">
+            <!-- Shop items will be injected here via JavaScript -->
+        </main>
+    </div>
+
+    <!-- Detail Modal -->
+    <div id="item-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title">Item Name</h2>
+                    <p id="modal-desc" class="modal-desc">Description goes here...</p>
+                    <div class="modal-meta">
+                        <span id="modal-type" class="badge">Type</span>
+                        <span id="modal-rarity" class="badge">Rarity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
